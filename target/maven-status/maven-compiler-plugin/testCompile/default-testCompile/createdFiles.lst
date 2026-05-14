@@ -1,0 +1,6 @@
+com\cts\mfrp\auction\tests\LoginTest.class
+com\cts\mfrp\auction\tests\RegistrationTest.class
+com\cts\mfrp\auction\tests\ProductTest.class
+com\cts\mfrp\auction\tests\WalletTest.class
+com\cts\mfrp\auction\tests\HomeTest.class
+com\cts\mfrp\auction\tests\VerifierTest.class

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    AuctionSabha Automation - Main TestNG Suite
+    Runs all test groups sequentially in dependency order.
+-->
+<suite name="AuctionSabha-TestSuite" verbose="1">
+
+    <listeners>
+        <listener class-name="com.cts.mfrp.auction.utils.ExtentReportListener"/>
+    </listeners>
+
+    <!-- Login and Authentication Tests -->
+    <test name="Login-Authentication-Tests">
+        <groups>
+            <run>
+                <include name="login"/>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.cts.mfrp.auction.tests.LoginTest"/>
+            <class name="com.cts.mfrp.auction.tests.RegistrationTest"/>
+        </classes>
+    </test>
+
+    <!-- Home / Auction Listing Tests -->
+    <test name="Home-Auction-Listing-Tests">
+        <groups>
+            <run>
+                <include name="auction"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.cts.mfrp.auction.tests.HomeTest"/>
+        </classes>
+    </test>
+
+    <!-- Product Seller Tests -->
+    <test name="Product-Seller-Tests">
+        <groups>
+            <run>
+                <include name="product"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.cts.mfrp.auction.tests.ProductTest"/>
+        </classes>
+    </test>
+
+    <!-- Verifier and Admin Tests -->
+    <test name="Verifier-Admin-Tests">
+        <groups>
+            <run>
+                <include name="verifier"/>
+                <include name="admin"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.cts.mfrp.auction.tests.VerifierTest"/>
+        </classes>
+    </test>
+
+    <!-- Wallet and Bidding Tests -->
+    <test name="Wallet-Bidding-Tests">
+        <groups>
+            <run>
+                <include name="wallet"/>
+                <include name="profile"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.cts.mfrp.auction.tests.WalletTest"/>
+        </classes>
+    </test>
+
+</suite>
